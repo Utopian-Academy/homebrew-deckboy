@@ -1,9 +1,9 @@
 cask "deckboy" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.99.435"
-  sha256 arm:   "90cefbada6d99c165148b22c5f3f32ec10c2ad8658a6eec841d19b4348b11030",
-         intel: "b9ae77a99bcf0ea7cddb805394a812425b2fa530f85c74863c989f3be1ad434c"
+  version "0.99.436"
+  sha256 arm:   "e8b6f9f377869af59a10d378becd7579a301c1e9a5c20fc8fbbf000f73d0ebde",
+         intel: "5d640692b00ad9af062d4e1776a9cd684cd31e05f76333dfcc1f13ef31baf816"
 
   url "https://github.com/Utopian-Academy/Deckboy/releases/download/v#{version}/Deckboy-#{version}-macos-#{arch}.dmg"
   name "Deckboy"
